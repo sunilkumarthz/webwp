@@ -4,7 +4,7 @@
 //     align-items: center;
 //     width: 100%;
 //     padding: 2rem 0px;
-//     background-color: $primary;
+//     background-color: var(--primary-color);
 //     height: 200px;
 //     flex-direction: column;
 //     h1 {
@@ -12,6 +12,10 @@
 //         color: $white;
 //     }
 // }
+.default-padding {
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+}
 .webwp--page {
     .entry-content {
         padding: 5rem 0px;
@@ -23,8 +27,8 @@
 .webwp--grids {
     // padding: 5rem 0;
     .post-title {
-        color: $primary;
-        font-family: $panton;
+        color: var(--primary-color);
+        font-family: var(--primary-font);
         font-weight: 700;
         overflow-wrap: break-word;
         hyphens: auto;
@@ -38,6 +42,10 @@
         justify-content: space-between;
         align-items: center;
         margin-bottom: 1rem;
+        .post_date,
+        .post_by {
+            font-size: 1.3rem;
+        }
     }
     .post-title {
         display: block;
@@ -70,8 +78,8 @@
     .page-link {
         text-decoration: none;
         padding: 10px 15px;
-        color: $primary;
-        border: 1px solid $primary;
+        color: var(--primary-color);
+        border: 1px solid var(--primary-color);
         border-radius: 4px;
         transition:
             background-color 0.3s,
@@ -79,14 +87,14 @@
     }
 
     .page-link:hover {
-        background-color: $primary;
+        background-color: var(--primary-color);
         color: $white;
     }
 
     .active .current {
-        background-color: $primary;
+        background-color: var(--primary-color);
         color: $white;
-        border: 1px solid $primary;
+        border: 1px solid var(--primary-color);
         padding: 1rem 1.5rem;
     }
 }
@@ -134,7 +142,7 @@
 
                 .fn {
                     font-weight: bold;
-                    color: $primary;
+                    color: var(--primary-color);
                 }
 
                 .comment-date {
@@ -161,7 +169,7 @@
 
         a {
             padding: 0.5em 1em;
-            background-color: $primary;
+            background-color: var(--primary-color);
             color: white;
             text-decoration: none;
             border-radius: 5px;

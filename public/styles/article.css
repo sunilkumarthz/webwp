@@ -2,63 +2,28 @@
   !*** css ./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./resources/styles/article.scss ***!
   \************************************************************************************************************************/
 @charset "UTF-8";
-@font-face {
-  font-family: "Panton";
-  src: url(../fonts/Panton-SemiBold.woff2) format("woff2"), url(../fonts/Panton-SemiBold.woff) format("woff");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Panton";
-  src: url(../fonts/Panton-Bold.woff2) format("woff2"), url(../fonts/Panton-Bold.woff) format("woff");
-  font-weight: bold;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Panton";
-  src: url(../fonts/Panton-Regular.woff2) format("woff2"), url(../fonts/Panton-Regular.woff) format("woff");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Panton";
-  src: url(../fonts/Panton-Black.woff2) format("woff2"), url(../fonts/Panton-Black.woff) format("woff");
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Panton";
-  src: url(../fonts/Panton-ExtraBold.woff2) format("woff2"), url(../fonts/Panton-ExtraBold.woff) format("woff");
-  font-weight: bold;
-  font-style: normal;
-  font-display: swap;
-}
 .poppins-regular {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 400;
   font-style: normal;
 }
 .poppins-medium {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 500;
   font-style: normal;
 }
 .poppins-semibold {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 600;
   font-style: normal;
 }
 .poppins-bold {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: normal;
 }
 .poppins-extrabold {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 800;
   font-style: normal;
 }
@@ -76,10 +41,10 @@ html {
 
 body {
   background-color: transparent;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 400;
   font-style: normal;
-  font-size: 1.6rem;
+  font-size: var(--base-size);
   line-height: 1.2;
   color: #000;
   text-size-adjust: none;
@@ -92,11 +57,11 @@ body {
  * Basic styles for links
  */
 a {
-  color: #472f91;
-  text-decoration: none;
+  color: var(--primary-color);
+  text-decoration: underline;
 }
 a:hover {
-  color: #472f91;
+  color: var(--primary-color);
 }
 
 a[href^=tel] {
@@ -112,7 +77,7 @@ a[href^=tel] {
  */
 hr {
   height: 1px;
-  background-color: #472f91;
+  background-color: var(--primary-color);
 }
 
 a:active,
@@ -125,6 +90,15 @@ li:active {
   text-decoration: none !important;
   -webkit-tap-highlight-color: transparent !important; /* Chrome/Safari */ /* Firefox */ /* IE10+ */
   user-select: none;
+}
+
+button:focus,
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #d6e5ea;
+  outline-offset: 2px;
 }
 
 img,
@@ -219,7 +193,7 @@ figure {
   margin-bottom: 2rem;
 }
 .section-block a {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 600;
   font-style: normal;
 }
@@ -260,7 +234,7 @@ figure {
 .inner-header .article-by {
   display: flex;
   align-items: center;
-  border: 1px solid #f7f4ec;
+  border: 1px solid var(--bg-color);
   padding: 1rem;
   margin: 1rem;
 }
@@ -270,7 +244,7 @@ figure {
 }
 
 .page .inner-header h1 {
-  border-bottom: 2px solid #472f91;
+  border-bottom: 2px solid var(--primary-color);
 }
 
 img {
@@ -295,7 +269,7 @@ img {
 input,
 select,
 textarea {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 600;
   font-style: normal;
   width: 100%;
@@ -365,7 +339,7 @@ textarea {
   padding: 0 1rem;
   display: inline-flex;
   align-items: center;
-  background-color: #f7f4ec;
+  background-color: var(--bg-color);
   font-size: 1.4rem;
   cursor: pointer;
 }
@@ -417,12 +391,12 @@ ol {
 }
 
 h1 {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: normal;
   font-size: 2.5rem;
   line-height: 1.5;
-  color: #472f91;
+  color: var(--primary-color);
 }
 @media (min-width: 768px) {
   h1 {
@@ -441,13 +415,13 @@ h1 {
 }
 
 h2 {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: normal;
   margin-bottom: 1rem;
   font-size: 2.6rem;
   line-height: 1.2;
-  color: #472f91;
+  color: var(--primary-color);
 }
 @media (min-width: 480px) {
   h2 {
@@ -461,57 +435,57 @@ h2 {
 }
 
 h3 {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: normal;
   margin-bottom: 1rem;
   font-size: 2.4rem;
   line-height: 1.2;
-  color: #472f91;
+  color: var(--primary-color);
 }
 
 h4 {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: normal;
   font-size: 2.2rem;
   line-height: 1.5;
-  color: #472f91;
+  color: var(--primary-color);
   margin-bottom: 1rem;
 }
 
 h5 {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: normal;
   font-size: 2rem;
   line-height: normal;
-  color: #472f91;
+  color: var(--primary-color);
   margin-bottom: 1rem;
 }
 
 h6 {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: normal;
   font-size: 1.8rem;
   line-height: normal;
-  color: #472f91;
+  color: var(--primary-color);
   margin-bottom: 1rem;
 }
 
 p,
 .para {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 400;
   font-style: normal;
-  font-size: 1.6rem;
+  font-size: var(--base-size);
   line-height: 1.7;
   margin: 0 0 20px;
 }
 
 .label {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 400;
   font-style: 700;
   font-size: 1.4rem;
@@ -541,42 +515,14 @@ p,
 }
 .wp-block-quote p {
   margin-bottom: 0.5rem;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 700;
   font-style: "italic";
 }
 .wp-block-quote cite {
   width: 100%;
-  border-bottom: 2px solid #472f91;
+  border-bottom: 2px solid var(--primary-color);
   display: block;
-}
-
-/* Screen Reader Text */
-.screen-reader-text {
-  clip: rect(1px, 1px, 1px, 1px);
-  width: 1px;
-  height: 1px;
-  position: absolute !important;
-  overflow: hidden;
-  word-wrap: normal !important;
-}
-.screen-reader-text:focus {
-  width: auto;
-  height: auto;
-  padding: 15px 20px;
-  border-top-right-radius: 2px;
-  display: block;
-  top: 5px;
-  left: 5px;
-  z-index: 100000; /* Above WP toolbar */
-  background-color: #f1f1f1;
-  box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.25);
-  font-size: 14px;
-  font-weight: bold;
-  line-height: normal;
-  color: #0baab0;
-  text-decoration: none;
-  clip: auto !important;
 }
 
 .wp-block-image {
@@ -593,27 +539,135 @@ p,
 }
 .breadcrumbs li {
   display: inline;
-  color: #2c8196;
+  color: var(--secondary-color);
   text-transform: capitalize;
 }
 .breadcrumbs li a {
-  color: #472f91;
+  color: var(--primary-color);
   text-decoration: none;
 }
 
 .btn {
-  border: 1px solid #472f91;
-  color: #472f91;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
   padding: 1rem 2rem;
 }
 .btn:hover {
-  border: 1px solid #2c8196;
-  color: #2c8196;
+  border: 1px solid var(--secondary-color);
+  color: var(--secondary-color);
+}
+
+/* Accessibility */
+/* Text meant only for screen readers. */
+.screen-reader-text {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute !important;
+  width: 1px;
+  word-wrap: normal !important;
+  /* Many screen reader and browser combinations announce broken words as they would appear visually. */
+}
+
+.screen-reader-text:focus {
+  background-color: #f1f1f1;
+  border-radius: 3px;
+  box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
+  clip: auto !important;
+  clip-path: none;
+  color: #21759b;
+  display: block;
+  font-size: 14px;
+  font-size: 0.875rem;
+  font-weight: bold;
+  height: auto;
+  right: 5px;
+  line-height: normal;
+  padding: 15px 23px 14px;
+  text-decoration: none;
+  top: 5px;
+  width: auto;
+  z-index: 100000;
+  /* Above WP toolbar. */
+}
+
+/* Do not show the outline on the skip link target. */
+#app[tabindex="-1"]:focus {
+  outline: 0;
+}
+
+/* Default styles for .wp-caption */
+.wp-caption {
+  border: 1px solid #ddd;
+  padding: 5px;
+  margin: 10px 0;
+  background-color: #f9f9f9;
+}
+
+/* Default styles for .wp-caption-text */
+.wp-caption-text {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #555;
+  text-align: center;
+  padding: 5px 0;
+}
+
+/* Default styles for .sticky */
+.sticky {
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Default styles for .gallery-caption */
+.gallery-caption {
+  font-size: 12px;
+  color: #555;
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* Default styles for .bypostauthor */
+.bypostauthor {
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* Default styles for .alignright */
+.alignright {
+  float: right;
+  margin-left: 10px;
+}
+
+/* Default styles for .alignleft */
+.alignleft {
+  float: left;
+  margin-right: 10px;
+}
+
+/* Default styles for .aligncenter */
+.aligncenter {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Clearfix for floated elements */
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
 }
 
 header {
   width: 100%;
-  background-color: #472f91;
+  background-color: var(--primary-color);
   color: #fff;
   transition: all 0.3s ease-in-out;
   box-shadow: 0 5px 20px 0 rgba(0, 0, 0, 0.05);
@@ -673,7 +727,7 @@ header .header .site-menu {
   }
 }
 header .header .site-menu.active {
-  background: #472f91;
+  background: var(--primary-color);
   width: 100%;
   height: calc(100vh - 100px);
   z-index: 1;
@@ -697,61 +751,123 @@ header .header .site-menu.active ul li {
 }
 header .header .site-menu.active ul li .nav-link {
   color: #fff;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-size: 2rem;
   padding: 0 12px;
   transition: ease-in-out 0.3s;
 }
 header .header .site-menu.active ul li .nav-link:hover {
-  color: #2c8196;
+  color: var(--secondary-color);
 }
 header .header .site-menu.active ul li.current-menu-item a {
-  color: #2c8196;
-}
-header .header .site-menu.active ul li::after {
-  display: none;
+  color: var(--secondary-color);
 }
 header .header .site-menu ul {
   display: flex;
   flex-flow: wrap;
   list-style: none;
+  align-items: center;
 }
 header .header .site-menu ul li {
   position: relative;
   list-style: none;
 }
-header .header .site-menu ul li:after {
-  content: "";
-  width: 2px;
-  height: 2.1rem;
-  background-color: #fff;
-  position: absolute;
-  right: 0;
-}
 header .header .site-menu ul li a {
   color: #fff;
-  font-family: "Poppins", sans-serif;
-  font-size: 2rem;
-  padding: 0 12px;
+  font-family: var(--secondary-font);
+  font-size: 1.5rem;
+  padding: 0.8rem 1.2rem;
   transition: ease-in-out 0.3s;
 }
 header .header .site-menu ul li a:hover {
-  color: #2c8196;
+  color: var(--secondary-color);
 }
 header .header .site-menu ul li.current-menu-item a {
-  color: #2c8196;
+  color: var(--secondary-color);
 }
 header .header .site-menu ul li:last-child a {
   padding-right: 0;
 }
-header .header .site-menu ul li:last-child:after {
+header .header .site-menu ul li .downarrow {
+  width: 19px;
+  height: auto;
+  margin-left: 4px;
+  opacity: 0.9;
+  position: relative;
+  top: 3px;
+}
+header .header .site-menu ul li .sub-menu {
   display: none;
+  transition: ease-in-out 0.3s;
+  width: 100%;
+  background-color: var(--primary-color);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  padding: 0.5rem 0;
+}
+header .header .site-menu ul li .sub-menu li {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  display: block;
+}
+header .header .site-menu ul li .sub-menu li a {
+  font-size: 1.5rem;
+  padding: 0.8rem 1.2rem;
+  display: block;
+  color: #fff;
+  transition: ease-in-out 0.3s;
+}
+header .header .site-menu ul li .sub-menu li a:hover {
+  color: var(--secondary-color);
+}
+header .header .site-menu ul li .sub-menu li .sub-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: var(--primary-color);
+  padding: 0.5rem 0;
+}
+header .header .site-menu ul li .sub-menu li .sub-menu li {
+  padding: 0.5rem 1rem;
+}
+header .header .site-menu ul li .sub-menu li .sub-menu li a {
+  font-size: 1.4rem;
+  padding: 0.8rem 1.2rem;
+}
+header .header .site-menu ul li .sub-menu li .sub-menu li .sub-menu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: var(--primary-color);
+  padding: 0.5rem 0;
+}
+header .header .site-menu ul li .sub-menu li .sub-menu li .sub-menu li {
+  padding: 0.5rem 1rem;
+}
+header .header .site-menu ul li .sub-menu li .sub-menu li .sub-menu li a {
+  font-size: 1.3rem;
+  padding: 0.8rem 1.2rem;
+}
+header .header .site-menu ul li .sub-menu li .sub-menu:hover {
+  display: flex;
+  flex-direction: column;
+}
+header .header .site-menu ul li .sub-menu:hover {
+  display: flex;
+  flex-direction: column;
+}
+header .header .site-menu ul li:hover .sub-menu {
+  display: flex;
+  flex-direction: column;
 }
 
 .site-footer {
   width: 100%;
   display: block;
-  background-color: #472f91;
+  background-color: var(--primary-color);
   padding: 1rem;
   background-repeat: no-repeat;
   background-size: cover;
@@ -769,6 +885,11 @@ header .header .site-menu ul li:last-child:after {
   }
 }
 
+.default-padding {
+  padding-top: 3rem;
+  padding-bottom: 5rem;
+}
+
 .webwp--page .entry-content {
   padding: 5rem 0px;
   display: block;
@@ -776,8 +897,8 @@ header .header .site-menu ul li:last-child:after {
 }
 
 .webwp--grids .post-title {
-  color: #472f91;
-  font-family: "Panton", sans-serif;
+  color: var(--primary-color);
+  font-family: var(--primary-font);
   font-weight: 700;
   overflow-wrap: break-word;
   hyphens: auto;
@@ -791,6 +912,10 @@ header .header .site-menu ul li:last-child:after {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 1rem;
+}
+.webwp--grids .post-meta .post_date,
+.webwp--grids .post-meta .post_by {
+  font-size: 1.3rem;
 }
 .webwp--grids .post-title {
   display: block;
@@ -818,19 +943,19 @@ header .header .site-menu ul li:last-child:after {
 .pagination-wrapper .page-link {
   text-decoration: none;
   padding: 10px 15px;
-  color: #472f91;
-  border: 1px solid #472f91;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
   border-radius: 4px;
   transition: background-color 0.3s, color 0.3s;
 }
 .pagination-wrapper .page-link:hover {
-  background-color: #472f91;
+  background-color: var(--primary-color);
   color: #fff;
 }
 .pagination-wrapper .active .current {
-  background-color: #472f91;
+  background-color: var(--primary-color);
   color: #fff;
-  border: 1px solid #472f91;
+  border: 1px solid var(--primary-color);
   padding: 1rem 1.5rem;
 }
 
@@ -874,7 +999,7 @@ header .header .site-menu ul li:last-child:after {
 }
 .comments-area .comment-list li .comment-meta .fn {
   font-weight: bold;
-  color: #472f91;
+  color: var(--primary-color);
 }
 .comments-area .comment-list li .comment-meta .comment-date {
   margin-left: 1em;
@@ -894,7 +1019,7 @@ header .header .site-menu ul li:last-child:after {
 }
 .comments-area .comment-navigation a {
   padding: 0.5em 1em;
-  background-color: #472f91;
+  background-color: var(--primary-color);
   color: white;
   text-decoration: none;
   border-radius: 5px;
@@ -941,11 +1066,12 @@ header .header .site-menu ul li:last-child:after {
   }
 }
 .grid-4-block .grid-item-inner {
-  background-color: #f7f4ec;
+  background-color: var(--bg-color);
   border-top-right-radius: 1.5rem;
   display: block;
   width: 100%;
   height: 100%;
+  text-decoration: none;
 }
 .grid-4-block .grid-image {
   position: relative;
@@ -957,10 +1083,10 @@ header .header .site-menu ul li:last-child:after {
   border-top-right-radius: 1.5rem;
 }
 .grid-4-block .grid-title {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 600;
   font-style: normal;
-  font-size: 1.6rem;
+  font-size: var(--base-size);
   line-height: 1.7;
   margin: 0 0 10px;
   padding: 1.5rem;
@@ -985,10 +1111,11 @@ header .header .site-menu ul li:last-child:after {
   }
 }
 .grid-3-block .grid-item-inner {
-  background-color: #f7f4ec;
+  background-color: var(--bg-color);
   border-top-right-radius: 1.5rem;
   display: block;
   width: 100%;
+  text-decoration: none;
 }
 .grid-3-block .grid-image {
   position: relative;
@@ -1000,10 +1127,10 @@ header .header .site-menu ul li:last-child:after {
   border-top-right-radius: 1.5rem;
 }
 .grid-3-block .grid-title {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 600;
   font-style: normal;
-  font-size: 1.6rem;
+  font-size: var(--base-size);
   line-height: 1.7;
   margin: 0 0 10px;
   padding: 1.5rem;
@@ -1022,11 +1149,11 @@ header .header .site-menu ul li:last-child:after {
   margin-bottom: 2rem;
 }
 .widget .widgettitle {
-  font-size: 1.6rem;
-  color: #472f91;
-  font-family: "Poppins", sans-serif;
+  font-size: var(--base-size);
+  color: var(--primary-color);
+  font-family: var(--secondary-font);
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #2c8196;
+  border-bottom: 2px solid var(--secondary-color);
   margin-bottom: 1rem;
 }
 .widget .wp-block-page-list,
@@ -1036,7 +1163,7 @@ header .header .site-menu ul li:last-child:after {
   list-style: none;
   padding: 0;
   margin: 0;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
 }
 .widget .wp-block-page-list ul,
 .widget .wp-block-categories ul,
@@ -1051,7 +1178,7 @@ header .header .site-menu ul li:last-child:after {
 .widget .wp-block-archives li,
 .widget .menu li {
   padding: 5px 0;
-  font-size: 1.6rem;
+  font-size: var(--base-size);
   line-height: 1.5;
   position: relative;
   transition: color 0.3s ease;
@@ -1072,7 +1199,7 @@ header .header .site-menu ul li:last-child:after {
   transition: color 0.3s ease, transform 0.3s ease;
   display: inline-flex;
   align-items: center;
-  font-family: "Panton", sans-serif;
+  font-family: var(--primary-font);
 }
 .widget .wp-block-page-list li a::before,
 .widget .wp-block-categories li a::before,
@@ -1080,7 +1207,7 @@ header .header .site-menu ul li:last-child:after {
 .widget .menu li a::before {
   content: "➔";
   font-size: 1.1rem;
-  color: #472f91;
+  color: var(--primary-color);
   margin-right: 8px;
   transition: color 0.3s ease, transform 0.3s ease;
 }
@@ -1088,13 +1215,13 @@ header .header .site-menu ul li:last-child:after {
 .widget .wp-block-categories li a:hover,
 .widget .wp-block-archives li a:hover,
 .widget .menu li a:hover {
-  color: #2c8196;
+  color: var(--secondary-color);
 }
 .widget .wp-block-page-list li a:hover::before,
 .widget .wp-block-categories li a:hover::before,
 .widget .wp-block-archives li a:hover::before,
 .widget .menu li a:hover::before {
-  color: #2c8196;
+  color: var(--secondary-color);
   transform: translateX(5px);
 }
 .widget .wp-block-latest-posts {
@@ -1130,11 +1257,11 @@ header .header .site-menu ul li:last-child:after {
   min-width: 50%;
 }
 .widget .wp-block-calendar caption {
-  font-size: 1.6rem;
-  color: #472f91;
-  font-family: "Poppins", sans-serif;
+  font-size: var(--base-size);
+  color: var(--primary-color);
+  font-family: var(--secondary-font);
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #2c8196;
+  border-bottom: 2px solid var(--secondary-color);
   margin-bottom: 1rem;
 }
 
@@ -1169,7 +1296,7 @@ header .header .site-menu ul li:last-child:after {
 .entry-container p a,
 .entry-container ul li a,
 .entry-container ol li a {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 600;
   font-style: normal;
   text-decoration: underline;
@@ -1187,7 +1314,7 @@ header .header .site-menu ul li:last-child:after {
 .entry-container figure {
   margin-bottom: 2rem;
   border-top-right-radius: 1.5rem;
-  background: #f7f4ec;
+  background: var(--bg-color);
   text-align: center;
 }
 .entry-container figure img {
@@ -1201,7 +1328,7 @@ header .header .site-menu ul li:last-child:after {
 .entry-container .entry-title {
   margin: 3rem 0;
   color: #000;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--secondary-font);
   font-weight: 600;
   font-style: normal;
 }
@@ -1248,16 +1375,13 @@ header .header .site-menu ul li:last-child:after {
 
 .article-nav {
   padding: 1rem 0;
-  background-color: #f7f4ec;
+  background-color: var(--bg-color);
 }
 .article-nav .navigation {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1rem;
-}
-.article-nav .navigation .screen-reader-text {
-  display: none;
 }
 .article-nav .navigation .nav-links {
   display: flex;
@@ -1271,14 +1395,14 @@ header .header .site-menu ul li:last-child:after {
 .article-nav .navigation .nav-links .nav-previous a,
 .article-nav .navigation .nav-links .nav-next a {
   display: inline-block;
-  color: #472f91;
+  color: var(--primary-color);
   text-decoration: none;
   font-weight: bold;
 }
 .article-nav .navigation .nav-links .nav-previous a:hover, .article-nav .navigation .nav-links .nav-previous a:focus,
 .article-nav .navigation .nav-links .nav-next a:hover,
 .article-nav .navigation .nav-links .nav-next a:focus {
-  color: #2c8196;
+  color: var(--secondary-color);
   text-decoration: underline;
 }
 .article-nav .navigation .nav-links .nav-previous a .meta-nav,
@@ -1290,7 +1414,7 @@ header .header .site-menu ul li:last-child:after {
 }
 .article-nav .navigation .nav-links .nav-previous a .post-title,
 .article-nav .navigation .nav-links .nav-next a .post-title {
-  font-size: 1.3rem;
+  font-size: var(--content-size);
 }
 .article-nav .navigation .nav-links .nav-previous {
   text-align: left;
@@ -1314,7 +1438,7 @@ header .header .site-menu ul li:last-child:after {
   display: inline-block;
   padding: 5px 10px;
   border-radius: 15px;
-  background-color: #f7f4ec;
+  background-color: var(--bg-color);
   color: #555;
   font-size: 14px;
   text-decoration: none;
@@ -1323,7 +1447,7 @@ header .header .site-menu ul li:last-child:after {
 
 /* Hover effect for tag links */
 .tags_post li a:hover {
-  background-color: #472f91; /* WordPress blue */
+  background-color: var(--primary-color); /* WordPress blue */
   color: #fff;
 }
 

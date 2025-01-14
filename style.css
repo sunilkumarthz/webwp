@@ -1,6 +1,6 @@
 /*
 Theme Name: WebWP
-Theme URI: https://wpsimplifiedbysunil.com
+Theme URI: https://sunilkumarthz.com/webwp
 Description: WebWP is a versatile WordPress starter theme designed for developers and designers looking to create customizable layouts and structures. It includes support for footer and sidebar widgets, making it easy to extend functionality and enhance user experience. Perfect for building unique websites with flexibility in design.
 Version: 1.0.0
 Author: sunilkumarthz
@@ -13,67 +13,3 @@ Tags: custom-menu, custom-logo, featured-images, threaded-comments, blog, news
 Tested up to: 6.3  
 Requires PHP: 7.4  
 */
-/* Default styles for .wp-caption */
-.wp-caption {
-    border: 1px solid #ddd;
-    padding: 5px;
-    margin: 10px 0;
-    background-color: #f9f9f9;
-}
-
-/* Default styles for .wp-caption-text */
-.wp-caption-text {
-    font-size: 12px;
-    line-height: 1.4;
-    color: #555;
-    text-align: center;
-    padding: 5px 0;
-}
-
-/* Default styles for .sticky */
-.sticky {
-    background-color: #fff3cd;
-    border: 1px solid #ffeeba;
-    padding: 10px;
-    border-radius: 5px;
-}
-
-/* Default styles for .gallery-caption */
-.gallery-caption {
-    font-size: 12px;
-    color: #555;
-    text-align: center;
-    margin-top: 5px;
-}
-
-/* Default styles for .bypostauthor */
-.bypostauthor {
-    font-weight: bold;
-    color: #0073aa;
-}
-
-/* Default styles for .alignright */
-.alignright {
-    float: right;
-    margin-left: 10px;
-}
-
-/* Default styles for .alignleft */
-.alignleft {
-    float: left;
-    margin-right: 10px;
-}
-
-/* Default styles for .aligncenter */
-.aligncenter {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* Clearfix for floated elements */
-.clearfix::after {
-    content: "";
-    clear: both;
-    display: table;
-}
