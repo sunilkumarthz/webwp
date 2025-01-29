@@ -9,7 +9,7 @@
 WebWP is a versatile WordPress starter theme tailored for developers and designers seeking to create customizable layouts and structures. This theme comes with built-in support for footer and sidebar widgets, making it easy to extend functionality and enhance the user experience. It is perfect for building unique websites with flexible design options.
 
 ### Version
-1.0.0
+1.0.2
 
 ### Author
 [sunilkumarthz](https://sunilkumarthz.com)

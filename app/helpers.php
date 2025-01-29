@@ -101,7 +101,7 @@ function webwp_breadcrumb()
         } elseif (is_page()) {
             $breadcrumbs[] = esc_html(get_the_title());
         } elseif (is_home()) {
-            $breadcrumbs[] = esc_html__('Blog', 'text-domain');
+            $breadcrumbs[] = esc_html__('Blog', 'webwp');
         }
 
         // Construct breadcrumbs output
